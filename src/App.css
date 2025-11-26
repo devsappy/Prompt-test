@@ -1,0 +1,17 @@
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Global section styling */
+section {
+  position: relative;
+  width: 100%;
+}
+
+/* Responsive container */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+}
